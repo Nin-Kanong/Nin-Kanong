@@ -9,18 +9,24 @@
 </a>
 
 
----
+<hr />
+
 <div align="center">
-
-<br/>
-
-[![Email](https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ninkanong200620@gmail.com)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-@Ninkanong-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Ninkanong)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Nin--Kanong-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nin-kanong/)
-
-<img src="assets/ember-divider.gif" alt="Animated ember divider" width="100%" />
-
+  <a href="mailto:ninkanong200620@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://t.me/Ninkanong">
+    <img src="https://img.shields.io/badge/TELEGRAM-@NINKANONG-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/nin-kanong/">
+    <img src="https://img.shields.io/badge/LINKEDIN-NIN--KANONG-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </div>
+
+<div align="center">
+  <img src="assets/ember-divider.gif" width="100%" />
+</div>
+
 
 
 
