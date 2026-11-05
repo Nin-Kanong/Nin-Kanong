@@ -10,18 +10,21 @@
 
 
 ---
-
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Nin--Kanong-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nin-Kanong)
-[![Focus](https://img.shields.io/badge/FOCUS-CYBERSECURITY-B91C1C?style=for-the-badge&logo=hackthebox&logoColor=white)](#about-me)
-[![Learning](https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-F59E0B?style=for-the-badge&logo=bookstack&logoColor=111111)](#current-focus)
+<br/>
+
+[![Email](https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ninkanong200620@gmail.com)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-@Ninkanong-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Ninkanong)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Nin--Kanong-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nin-kanong/)
 
 <img src="assets/ember-divider.gif" alt="Animated ember divider" width="100%" />
 
 </div>
 
-<a id="about-me"></a>
+
+
+
 ## About Me
 
 Hello, I’m **Nin Kanong**, a Network Engineering and Security student at **Norton University** with a strong interest in cybersecurity, network infrastructure, and practical defensive security.
