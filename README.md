@@ -33,7 +33,7 @@
 
 ## About Me
 
-Hello, I’m **Nin Kanong**, a **Network Engineering and Security** student at **Norton University** skilled in Offensive Security, network infrastructure, and Defensive security | Linux Skilled. 
+Hello, I’m **Nin Kanong**, a **Network Engineering and Security** student at **Norton University** skilled in Offensive Security, Network Infrastructure, and Defensive security | Linux Skilled. 
 
 > Every secure system was once vulnerable; weaknesses are not the end of potential, but the beginning of evolution - The Architecture of Human Growth.
 
