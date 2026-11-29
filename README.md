@@ -37,6 +37,8 @@ Hello, I’m **Nin Kanong**, a **Network Engineering and Security** student at *
 
 > Every secure system was once vulnerable; weaknesses are not the end of potential, but the beginning of evolution - The Architecture of Human Growth.
 
+Join my CTF Team: https://tryhackme.com/manage-account/teams?joinTeam=64feccb0eb
+
 <a id="tech-stack"></a>
 
 
