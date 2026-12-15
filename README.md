@@ -37,7 +37,7 @@ Hello, I’m **Nin Kanong**, a **Network Engineering and Security** student at *
 
 > **Sharing knowledge and helping others is part of my DNA.**
 
-To be a part of my Team: https://tryhackme.com/manage-account/teams?joinTeam=e9706e7606
+> **To Be My Part Of Team**: https://tryhackme.com/manage-account/teams?joinTeam=e9706e7606
 
 <a id="tech-stack"></a>
 
