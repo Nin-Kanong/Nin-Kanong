@@ -35,7 +35,7 @@
 
 Hello, I’m **Nin Kanong**, a **Network Engineering and Security** student at **Norton University** skilled in Offensive Security, Network Infrastructure, and Defensive security | Linux Skilled. 
 
-> **Slo Development**
+> **Solo Development**
 
 **To Be A Part Of My Team**: https://tryhackme.com/manage-account/teams?joinTeam=e9706e7606
 
